@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="./success.html">
+        <label for="user">user name: </label>
+        <input type="text"id="user" pattern="[a-z0-9]+@(gmail|yahoo)\.(com|at|org|in|gov|co)" required autofocus><br><br>
+
+        <label>Password: </label>
+        <input type="text" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,16}" required title="Password should be in 1upper
+        lowe,special char, numbers,range min 8 to max 16"><br><br>
+
+        <input type="submit" value="Login">&nbsp;
+        <input type="button" onclick="window.location.href='./forget.html'" value="forget Password">&nbsp;
+        <input type="button" onclick="window.location.href='./signup.html'" value="signup">&nbsp;
+    </form>
+    
+</body>
+</html>
